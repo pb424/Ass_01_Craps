@@ -28,7 +28,7 @@ public class craps {
                 System.out.println(initialSum + " is the point.");
 
                 do {
-                    System.out.println("Trying for point!");
+                    System.out.println("Trying for point! (" + initialSum + ")");
 
                     userRoll1 = rand.nextInt(1,7);
                     userRoll2 = rand.nextInt(1,7);
